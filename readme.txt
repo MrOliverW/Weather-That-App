@@ -1,5 +1,6 @@
 Need access node.js environment. (wanna keep those API keys hidden)
 Need access to Weatherstack API Access Key (free)
+https://youtu.be/2mnIP4Gqrd0
 
 
 A small JS web app that integrate with the WeatherStack app.
